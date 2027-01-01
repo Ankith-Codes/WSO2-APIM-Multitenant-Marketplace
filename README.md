@@ -216,8 +216,10 @@ project2-multitenant/
 ├── .github/workflows/
 │   └── deploy-apis.yml           # 5-job CI/CD pipeline
 ├── .spectral.yaml                # OpenAPI linting rules
+├── Arch.html                     # Architecture diagram, open in a browser
 ├── docker-compose.yml
-└── ecosystem.config.js
+├── ecosystem.config.js
+└── LICENSE                       # MIT
 ```
 
 ---
